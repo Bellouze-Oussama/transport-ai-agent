@@ -1,0 +1,20 @@
+# Environnement
+.env
+venv/
+__pycache__/
+
+# Base de données
+*.db
+*.sqlite
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
